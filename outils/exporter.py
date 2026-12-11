@@ -20,9 +20,9 @@ LIENS_PUBLICS = {
     "ayaqli": "https://github.com/rassoul7/AYAQLI",
 }
 # Projets du profil maître qu'on ne montre pas sur le portfolio (ils restent dans les CV).
-# Coups brillants Chess.com (Stats > Brilliant Moves, « All »), relevé à la main le 8 novembre 2026 :
+# Coups brillants Chess.com (Stats > Brilliant Moves, « All »), relevé à la main le 11 décembre 2026 :
 # l'API publique ne fournit pas ce chiffre. À mettre à jour ici.
-BRILLANTS = 157
+BRILLANTS = 164
 MASQUES_PORTFOLIO = {"sensante"}
 PREUVE_PRIVEE = {"fr": "Dépôt privé, démonstration sur demande", "en": "Private repository, demo on request"}
 
